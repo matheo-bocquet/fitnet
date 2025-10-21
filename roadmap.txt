@@ -1,0 +1,79 @@
+roadmap : 
+
+🎯 MVP (Minimum Viable Product – version 1)
+
+👉 Le but est d’avoir un réseau social fonctionnel de base que tu peux montrer rapidement.
+
+Auth & profils
+
+Inscription / connexion / déconnexion (JWT ou OAuth).
+
+Profil utilisateur simple (photo, bio, sport pratiqué).
+
+Posts & fil d’actualité
+
+Publier un entraînement (texte + option image).
+
+Feed global (posts récents).
+
+Liker / commenter un post.
+
+Relations sociales
+
+Suivre / se désabonner d’un utilisateur.
+
+Voir le profil public d’un autre sportif (avec ses posts).
+
+⚡ À ce stade → tu as déjà une vraie app sociale fonctionnelle.
+
+⚡ Version 2 : Progression & communauté
+
+👉 On ajoute la valeur unique du réseau : le côté sport et suivi perso.
+
+Stats & progression
+
+Historique des entraînements de l’utilisateur.
+
+Graphiques simples (ex : nombre de séances / km parcourus par semaine).
+
+Objectifs personnels (ex : “faire 3 séances par semaine”).
+
+Défis & gamification
+
+Participer à un défi communautaire (ex : “courir 50 km ce mois-ci”).
+
+Gagner des badges simples (ex : “1er entraînement publié”, “10 séances”).
+
+🔥 Version 3 : Rôles avancés (coach & admin)
+
+👉 Une fois que la base est solide, tu rends ton réseau plus “pro”.
+
+Coach
+
+Profil vérifié (badge “Coach”).
+
+Publier des programmes d’entraînement.
+
+Créer des défis pour la communauté.
+
+Admin
+
+Tableau de bord admin (gestion utilisateurs & contenus).
+
+Suppression des posts signalés.
+
+Gestion des rôles (coach / admin / modérateur).
+
+🚀 Version 4 : Premium & fonctionnalités avancées
+
+👉 Pour aller encore plus loin si tu veux impressionner.
+
+Notifications push (likes, commentaires, nouveaux défis).
+
+Classement / leaderboard par sport.
+
+Monétisation (coach → programmes payants / premium).
+
+Intégration API (Strava, Fitbit, Apple Health, Garmin).
+
+Mode sombre / clair.

@@ -1,0 +1,55 @@
+en bas onglet:
+
+1️⃣ Feed
+
+Affiche les posts des utilisateurs → MVP
+
+Permet de liker/commenter → interaction sociale
+
+Affiche les posts des personnes que l’utilisateur suit → relations sociales
+
+✅ Couverture : partage d’entraînements, interactions, feed.
+
+2️⃣ Recherche
+
+Barre de recherche → trouver des utilisateurs / hashtags
+
+Suggestions → découvrir de nouveaux sportifs ou communautés
+
+Éventuellement filtres avancés (par sport, par niveau)
+
+✅ Couverture : suivi de nouveaux utilisateurs, découverte, exploration de contenus.
+
+3️⃣ Défis
+
+Liste des challenges → participer ou créer
+
+Détails d’un défi : participants, statistiques, progression
+
+Gamification → badges / points
+
+✅ Couverture : challenges, gamification, engagement communautaire.
+
+4️⃣ Stats
+
+Graphiques de progression → suivi des performances personnelles
+
+Historique des entraînements
+
+Objectifs personnels → motivation, suivi perso
+
+✅ Couverture : suivi personnel, visualisation des progrès, objectifs, statistiques.
+
+5️⃣ Profil
+
+Bio, photo, sports pratiqués
+
+Liste des posts publiés
+
+Paramètres → modifier profil, déconnexion
+
+(Si rôle coach) → programmes / défis créés
+
+(Si admin) → options de modération (peut être caché pour MVP)
+
+✅ Couverture : gestion du profil, rôle spécial coach/admin, personnalisation, contrôle du compte.

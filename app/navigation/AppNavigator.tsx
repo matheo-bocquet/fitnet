@@ -1,7 +1,7 @@
 import React from 'react';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import Tabs from '..'; 
-import CreatePostScreen from '../screens/CreatePostScreen';
+import CreatePostScreen from '../screens/utilisateur/CreatePostScreen';
 
 export type RootStackParamList = {
   Tabs: undefined;

@@ -1,0 +1,107 @@
+liste des pages :
+
+MVP (version de base)
+
+Écran de démarrage / splash screen (logo + chargement).
+
+Onboarding (facultatif mais stylé → slides d’explication).
+
+Connexion / Inscription (formulaire + possibilité d’oublier le mot de passe).
+
+Fil d’actualité (Home / Feed)
+
+Posts récents (texte, photo, stats).
+
+Like & commentaires.
+
+Page de création de post (ajout entraînement + photo + tags).
+
+Profil utilisateur
+
+Photo, bio, sport pratiqué.
+
+Liste des posts de l’utilisateur.
+
+Page de recherche / découverte
+
+Chercher des sportifs.
+
+Explorer des hashtags (#course, #muscu).
+
+Paramètres / compte
+
+Modifier profil.
+
+Déconnexion.
+
+⚡ Version 2 – Progression & communauté
+
+Page “Mes entraînements”
+
+Historique des séances.
+
+Bouton “Ajouter entraînement”.
+
+Page “Mes statistiques”
+
+Graphiques (progression par semaine / mois).
+
+Objectifs persos.
+
+Page “Défis”
+
+Liste des défis en cours.
+
+Rejoindre un défi.
+
+Détail d’un défi (participants, stats).
+
+🔥 Version 3 – Rôles avancés (coach & admin)
+
+Profil Coach (avec badge vérifié).
+
+Programmes proposés.
+
+Défis créés.
+
+Page Programme d’entraînement (Coach)
+
+Liste d’exercices / routines.
+
+Possibilité de s’abonner / suivre un programme.
+
+Dashboard Admin
+
+Liste des utilisateurs.
+
+Liste des posts signalés.
+
+Bouton “supprimer / bannir”.
+
+🚀 Version 4 – Premium / options avancées
+
+Page Notifications
+
+Likes, commentaires, nouveaux followers.
+
+Nouveaux défis.
+
+Messagerie privée (chat simple entre sportifs ou avec coachs).
+
+Classements / Leaderboard
+
+Classement par défis.
+
+Classement global (ex : nombre de séances).
+
+Abonnement Premium (si tu veux pousser)
+
+Accès aux programmes coach premium.
+
+Gestion paiement (Stripe / in-app purchase).
+
+Paramètres avancés
+
+Mode sombre / clair.
+
+Gestion confidentialité.
